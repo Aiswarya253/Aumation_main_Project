@@ -25,9 +25,9 @@ public class Check_Out {
 @FindBy(xpath="//input[@id='termsofservice' and @name='termsofservice']")WebElement services;
 @FindBy(xpath="//button[@id='checkout']")WebElement checkout;
 @FindBy(xpath="//input[@id='BillingNewAddress_FirstName']")WebElement fname;
-  @FindBy(xpath="//input[@id='BillingNewAddress_LastName']")WebElement lname;
-  @FindBy(xpath="//input[@id='BillingNewAddress_Email']")WebElement mail;
-  @FindBy(xpath="//input[@id='BillingNewAddress_Company']")WebElement com;
+@FindBy(xpath="//input[@id='BillingNewAddress_LastName']")WebElement lname;
+ @FindBy(xpath="//input[@id='BillingNewAddress_Email']")WebElement mail;
+ @FindBy(xpath="//input[@id='BillingNewAddress_Company']")WebElement com;
  @FindBy(xpath="//select[@id='BillingNewAddress_CountryId']")WebElement select; 
   @FindBy(xpath="//input[@id='BillingNewAddress_City']")WebElement city;
   @FindBy(xpath="//input[@id='BillingNewAddress_Address1']")WebElement add1;
@@ -42,6 +42,7 @@ public class Check_Out {
   @FindBy(xpath="//div[@id='payment-method-buttons-container']//child::input")WebElement sub;
   @FindBy(xpath="//div[@id='payment-info-buttons-container']//child::input")WebElement subm;
   @FindBy(xpath="//div[@id='confirm-order-buttons-container']//child::input")WebElement confirm;
+  @FindBy(xpath="//div[@class='title']//child::strong")WebElement msg;
 
 public Check_Out(WebDriver driver) {
 	this.driver = driver;
@@ -128,5 +129,11 @@ public void submit() {
 }
 public void confirmed() {
 	confirm.click();
+}
+public String getmsg() {
+	return msg.getText();
+} 
+public boolean isdisplayed() {
+	return msg.isDisplayed();
 }
 }

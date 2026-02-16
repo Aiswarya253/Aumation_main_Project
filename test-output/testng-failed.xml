@@ -6,9 +6,9 @@
       <class name="Test.Test">
         <methods>
           <include name="end"/>
+          <include name="test6"/>
           <include name="browserclose"/>
           <include name="setup"/>
-          <include name="test3"/>
           <include name="url"/>
         </methods>
       </class> <!-- Test.Test -->

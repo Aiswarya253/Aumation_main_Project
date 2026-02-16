@@ -45,7 +45,7 @@ public void setup() {
 
 @BeforeMethod
 public void url() {
-	driver.get(url);
+	driver.get(url); //browser to navigate to the given URL
 	
 }
 

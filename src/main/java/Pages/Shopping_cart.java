@@ -14,7 +14,7 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 public class Shopping_cart {
 WebDriver driver;
 WebDriverWait wait;
-//click image-->click add to cart-->click close icon-->tick checkbox-->click update cart button
+//click image-->click add to cart-->click close icon-->tick checkbox-->click update cart button-->verify empty cart message 
 
 //Define WebElements using PageFactory and @FindBy annotation
 @FindBy(xpath="//img[@src='https://demowebshop.tricentis.com/content/images/thumbs/0000224_141-inch-laptop_125.png']")WebElement img;

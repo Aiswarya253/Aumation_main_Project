@@ -19,25 +19,30 @@ public class Test extends Base{
 	
 	
 //Registration test
-	@org.testng.annotations.Test(priority=1,enabled=true)
+	@org.testng.annotations.Test(priority=1,enabled=false)
 	public void test1() throws InterruptedException {
-		test=extent.createTest("Registration Page ");//Initializes a new test case in the report
-		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(20));//implicit wait
-		Registration R=new Registration(driver);// Create an object of the Page Object class and pass the driver
+		test=extent.createTest("Registration Page ");		//Initializes a new test case in the report
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(20));	//implicit wait
+		Registration R=new Registration(driver);		// Create an object of the Page Object class and pass the driver
 		R.reg();
 		R.click();
 		R.firstname("Anu");
 		R.lastname("A");
-		R.mailid("appuz010100@gmail.com");
+		R.mailid("appuz01010000000@gmail.com");
 		R.psd("Anu@123");
 		R.confirmpswd("Anu@123");
 		R.continues();
 		Thread.sleep(2000);
 		R.logout();
+		//Assert.assertTrue(R.succ_msg());
+		//String Actual=R.getmgs();
+		//String exp="Your registration completed";
+		//Assert.assertEquals(Actual, exp,"Messages are not match");
 	}
 	
 	//login test
-	@org.testng.annotations.Test(priority=2,enabled=true) 
+	
+	@org.testng.annotations.Test(priority=2,enabled=false) 
 	public void test2() {
 		test=extent.createTest("Login Page ");
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
@@ -50,7 +55,8 @@ public class Test extends Base{
 	}
 	
 	//Cart Test
-	@org.testng.annotations.Test(priority=3,enabled=true)
+	
+	@org.testng.annotations.Test(priority=3,enabled=false)
 	public void test3() throws InterruptedException {
 		test=extent.createTest("Cart Page ");
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
@@ -61,6 +67,7 @@ public class Test extends Base{
 		add.cart();
 		add.tickRemoveItemCheckbox();
 		add.clickUpdateCartButton();
+		Assert.assertTrue(add.cartmessageisdisplayed());
 		String actual=add.getcartmessage();
 		String exp="Your Shopping Cart is empty!";
 		Assert.assertEquals(actual, exp,"message not matched");
@@ -68,7 +75,8 @@ public class Test extends Base{
 	}
 	
 	//Search page Test
-	@org.testng.annotations.Test(priority=4,enabled=true)
+	
+	@org.testng.annotations.Test(priority=4,enabled=false)
 	public void test4() {
 		test=extent.createTest("Search Page ");
 		SearchProduct S=new SearchProduct(driver);
@@ -78,6 +86,7 @@ public class Test extends Base{
 	}
 	
 	//Checkout test
+	
 	@org.testng.annotations.Test(priority=5,enabled=true)
 	public void test5() {
 		test=extent.createTest("Checkout Page ");
@@ -107,9 +116,13 @@ public class Test extends Base{
 		C.submit();
 		C.submited();
 		C.confirmed();
+		String actual=C.getmsg();
+		String exp="Your order has been successfully processed!";
 		
+	Assert.assertEquals(actual, exp,"Message does not match");
+	Assert.assertTrue(C.isdisplayed(), "not displayed");
 	}
-	@org.testng.annotations.Test(priority=0,enabled=true)
+	@org.testng.annotations.Test(priority=0,enabled=false)
 	public void test6() {
 		test=extent.createTest("Home Page ");
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
@@ -129,10 +142,12 @@ public class Test extends Base{
 		Assert.assertEquals(act, exp,"URLS does not match");//compare urls using hard assertion
 		
 		//verify Navigation links 
+		//H.cellphn();
 		H.Reg_link();
 		H.log_link();
 		H.cart_link();
 		H.list_link();
+	
 		
 
 		

@@ -2,8 +2,10 @@ package Pages;
 
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
+import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
+import org.openqa.selenium.support.ui.ExpectedConditions;
 
 public class Home_page {
 WebDriver driver;
@@ -15,6 +17,8 @@ WebDriver driver;
 @FindBy(xpath="//a[text()='Log in']")WebElement log ;
 @FindBy(xpath="//span[text()='Shopping cart']")WebElement cart;
 @FindBy(xpath="//a[text()='Wishlist']")WebElement wish;
+@FindBy(xpath="//a[@href='/electronics']")WebElement ele;
+@FindBy(xpath="//a[@href='/cell-phones']")WebElement cell;
 
 public Home_page(WebDriver driver) {
 	this.driver=driver;
@@ -43,4 +47,5 @@ public void cart_link() {
 public void list_link() {
 	wish.click();
 }
+
 }
