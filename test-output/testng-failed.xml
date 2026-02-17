@@ -6,10 +6,10 @@
       <class name="Test.Test">
         <methods>
           <include name="end"/>
-          <include name="test6"/>
           <include name="browserclose"/>
           <include name="setup"/>
           <include name="url"/>
+          <include name="test1"/>
         </methods>
       </class> <!-- Test.Test -->
     </classes>

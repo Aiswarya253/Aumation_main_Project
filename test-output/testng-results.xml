@@ -1,25 +1,120 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="5" total="6" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-02-16T19:10:02 IST" name="Default suite" finished-at="2026-02-16T19:10:27 IST" duration-ms="25158">
+  <suite started-at="2026-02-17T14:17:05 IST" name="Default suite" finished-at="2026-02-17T14:18:01 IST" duration-ms="56360">
     <groups>
     </groups>
-    <test started-at="2026-02-16T19:10:02 IST" name="Default test" finished-at="2026-02-16T19:10:27 IST" duration-ms="25158">
+    <test started-at="2026-02-17T14:17:05 IST" name="Default test" finished-at="2026-02-17T14:18:01 IST" duration-ms="56360">
       <class name="Test.Test">
-        <test-method is-config="true" signature="setup()[pri:0, instance:Test.Test@7eac9008]" started-at="2026-02-16T19:10:02 IST" name="setup" finished-at="2026-02-16T19:10:14 IST" duration-ms="11695" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:Test.Test@7eac9008]" started-at="2026-02-17T14:17:05 IST" name="setup" finished-at="2026-02-17T14:17:20 IST" duration-ms="15696" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method is-config="true" signature="url()[pri:0, instance:Test.Test@7eac9008]" started-at="2026-02-16T19:10:14 IST" name="url" finished-at="2026-02-16T19:10:14 IST" duration-ms="767" status="PASS">
+        <test-method is-config="true" signature="url()[pri:0, instance:Test.Test@7eac9008]" started-at="2026-02-17T14:17:20 IST" name="url" finished-at="2026-02-17T14:17:21 IST" duration-ms="692" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- url -->
-        <test-method signature="test5()[pri:5, instance:Test.Test@7eac9008]" started-at="2026-02-16T19:10:14 IST" name="test5" finished-at="2026-02-16T19:10:25 IST" duration-ms="11131" status="PASS">
+        <test-method signature="test6()[pri:0, instance:Test.Test@7eac9008]" started-at="2026-02-17T14:17:21 IST" name="test6" finished-at="2026-02-17T14:17:26 IST" duration-ms="4507" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test6 -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:Test.Test@7eac9008]" started-at="2026-02-17T14:17:26 IST" name="browserclose" finished-at="2026-02-17T14:17:26 IST" duration-ms="22" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=test6 status=SUCCESS method=Test.test6()[pri:0, instance:Test.Test@7eac9008] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="url()[pri:0, instance:Test.Test@7eac9008]" started-at="2026-02-17T14:17:26 IST" name="url" finished-at="2026-02-17T14:17:26 IST" duration-ms="707" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- url -->
+        <test-method signature="test1()[pri:1, instance:Test.Test@7eac9008]" started-at="2026-02-17T14:17:26 IST" name="test1" finished-at="2026-02-17T14:17:32 IST" duration-ms="5255" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test1 -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:Test.Test@7eac9008]" started-at="2026-02-17T14:17:32 IST" name="browserclose" finished-at="2026-02-17T14:17:32 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=test1 status=SUCCESS method=Test.test1()[pri:1, instance:Test.Test@7eac9008] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="url()[pri:0, instance:Test.Test@7eac9008]" started-at="2026-02-17T14:17:32 IST" name="url" finished-at="2026-02-17T14:17:32 IST" duration-ms="706" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- url -->
+        <test-method signature="test2()[pri:2, instance:Test.Test@7eac9008]" started-at="2026-02-17T14:17:32 IST" name="test2" finished-at="2026-02-17T14:17:36 IST" duration-ms="3582" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test2 -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:Test.Test@7eac9008]" started-at="2026-02-17T14:17:36 IST" name="browserclose" finished-at="2026-02-17T14:17:36 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=test2 status=SUCCESS method=Test.test2()[pri:2, instance:Test.Test@7eac9008] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="url()[pri:0, instance:Test.Test@7eac9008]" started-at="2026-02-17T14:17:36 IST" name="url" finished-at="2026-02-17T14:17:37 IST" duration-ms="827" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- url -->
+        <test-method signature="test3()[pri:3, instance:Test.Test@7eac9008]" started-at="2026-02-17T14:17:37 IST" name="test3" finished-at="2026-02-17T14:17:42 IST" duration-ms="5179" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test3 -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:Test.Test@7eac9008]" started-at="2026-02-17T14:17:42 IST" name="browserclose" finished-at="2026-02-17T14:17:42 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=test3 status=SUCCESS method=Test.test3()[pri:3, instance:Test.Test@7eac9008] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="url()[pri:0, instance:Test.Test@7eac9008]" started-at="2026-02-17T14:17:42 IST" name="url" finished-at="2026-02-17T14:17:43 IST" duration-ms="826" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- url -->
+        <test-method signature="test4()[pri:4, instance:Test.Test@7eac9008]" started-at="2026-02-17T14:17:43 IST" name="test4" finished-at="2026-02-17T14:17:47 IST" duration-ms="4421" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test4 -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:Test.Test@7eac9008]" started-at="2026-02-17T14:17:47 IST" name="browserclose" finished-at="2026-02-17T14:17:47 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=test4 status=SUCCESS method=Test.test4()[pri:4, instance:Test.Test@7eac9008] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="url()[pri:0, instance:Test.Test@7eac9008]" started-at="2026-02-17T14:17:47 IST" name="url" finished-at="2026-02-17T14:17:48 IST" duration-ms="686" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- url -->
+        <test-method signature="test5()[pri:5, instance:Test.Test@7eac9008]" started-at="2026-02-17T14:17:48 IST" name="test5" finished-at="2026-02-17T14:17:59 IST" duration-ms="11444" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- test5 -->
-        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:Test.Test@7eac9008]" started-at="2026-02-16T19:10:25 IST" name="browserclose" finished-at="2026-02-16T19:10:26 IST" duration-ms="40" status="PASS">
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:Test.Test@7eac9008]" started-at="2026-02-17T14:17:59 IST" name="browserclose" finished-at="2026-02-17T14:17:59 IST" duration-ms="1" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -30,7 +125,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- browserclose -->
-        <test-method is-config="true" signature="end()[pri:0, instance:Test.Test@7eac9008]" started-at="2026-02-16T19:10:26 IST" name="end" finished-at="2026-02-16T19:10:27 IST" duration-ms="1450" status="PASS">
+        <test-method is-config="true" signature="end()[pri:0, instance:Test.Test@7eac9008]" started-at="2026-02-17T14:17:59 IST" name="end" finished-at="2026-02-17T14:18:01 IST" duration-ms="1607" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- end -->

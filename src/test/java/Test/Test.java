@@ -19,7 +19,7 @@ public class Test extends Base{
 	
 	
 //Registration test
-	@org.testng.annotations.Test(priority=1,enabled=false)
+	@org.testng.annotations.Test(priority=1,enabled=true)
 	public void test1() throws InterruptedException {
 		test=extent.createTest("Registration Page ");		//Initializes a new test case in the report
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(20));	//implicit wait
@@ -28,21 +28,22 @@ public class Test extends Base{
 		R.click();
 		R.firstname("Anu");
 		R.lastname("A");
-		R.mailid("appuz01010000000@gmail.com");
+		R.mailid("appuz999999@gmail.com");
 		R.psd("Anu@123");
 		R.confirmpswd("Anu@123");
 		R.continues();
-		Thread.sleep(2000);
+		
+		Assert.assertTrue(R.succ_msg());
+				String Actual=R.getmgs();
+				String exp="Your registration completed";
+				Assert.assertEquals(Actual, exp,"Messages are not match");
 		R.logout();
-		//Assert.assertTrue(R.succ_msg());
-		//String Actual=R.getmgs();
-		//String exp="Your registration completed";
-		//Assert.assertEquals(Actual, exp,"Messages are not match");
+		
 	}
 	
 	//login test
 	
-	@org.testng.annotations.Test(priority=2,enabled=false) 
+	@org.testng.annotations.Test(priority=2,enabled=true) 
 	public void test2() {
 		test=extent.createTest("Login Page ");
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
@@ -56,7 +57,7 @@ public class Test extends Base{
 	
 	//Cart Test
 	
-	@org.testng.annotations.Test(priority=3,enabled=false)
+	@org.testng.annotations.Test(priority=3,enabled=true)
 	public void test3() throws InterruptedException {
 		test=extent.createTest("Cart Page ");
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
@@ -76,7 +77,7 @@ public class Test extends Base{
 	
 	//Search page Test
 	
-	@org.testng.annotations.Test(priority=4,enabled=false)
+	@org.testng.annotations.Test(priority=4,enabled=true)
 	public void test4() {
 		test=extent.createTest("Search Page ");
 		SearchProduct S=new SearchProduct(driver);
@@ -122,7 +123,7 @@ public class Test extends Base{
 	Assert.assertEquals(actual, exp,"Message does not match");
 	Assert.assertTrue(C.isdisplayed(), "not displayed");
 	}
-	@org.testng.annotations.Test(priority=0,enabled=false)
+	@org.testng.annotations.Test(priority=0,enabled=true)
 	public void test6() {
 		test=extent.createTest("Home Page ");
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));

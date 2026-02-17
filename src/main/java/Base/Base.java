@@ -35,7 +35,7 @@ public void setup() {
 	extent.attachReporter(report);
 	
 	//create test entry
-	extent.setSystemInfo("Host", "LocalHost");
+	extent.setSystemInfo("Host", "LocalHost"); //add environment/system details to  test report.
 	extent.setSystemInfo("OS", "Windows");
 	extent.setSystemInfo("Tester Name", "Aiswarya");
 	extent.setSystemInfo("Browser", "Chrome");

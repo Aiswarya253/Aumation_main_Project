@@ -18,11 +18,7 @@
     <version>4.40.0</version>
     <scope>compile</scope>
 </dependency>
-  	<dependency>
-  		<groupId>Techmindz</groupId>
-  		<artifactId>POM</artifactId>
-  		<version>0.0.1-SNAPSHOT</version>
-  	</dependency>
+  	
   	<dependency> <groupId>com.aventstack</groupId> 
   	<artifactId>extentreports</artifactId>
   	 <version>3.1.2</version> 

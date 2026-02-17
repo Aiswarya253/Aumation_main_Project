@@ -67,16 +67,17 @@ public void confirmpswd(String cpsd) {
 public void continues() {
 	con.click();
 }
+
+public String getmgs() {
+	//wait.until(ExpectedConditions.textToBePresentInElement(msg,"Your registration completed"));
+	return msg.getText();
+}
+public boolean succ_msg() {
+	//wait.until(ExpectedConditions.textToBePresentInElement(msg,"Your registration completed"));
+	return msg.isDisplayed();
+}
 public void logout() {
 	l_out.click();
 }
-//public String getmgs() {
-	//wait.until(ExpectedConditions.textToBePresentInElement(msg,"Your registration completed"));
-	//return msg.getText();
-//}
-//public boolean succ_msg() {
-	//wait.until(ExpectedConditions.textToBePresentInElement(msg,"Your registration completed"));
-	//return msg.isDisplayed();
-//}
 
 }
